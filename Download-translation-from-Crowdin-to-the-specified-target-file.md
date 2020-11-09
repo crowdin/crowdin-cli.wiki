@@ -38,3 +38,5 @@ where:
 - `file` - the resulting file pattern. Currently, only Android XML (*.xml) and macOS strings (*.strings) file formats are supported.
 - `sources` - source files in Crowdin whose translations should be exported. As an alternative, you can also specify `branches` and `directories` (but not simultaneously).
 - `labels` - Labels for strings filtering. Optional.
+
+As a result, `file.xlsx` translations (filtered by labels `mobile` and `ui`) will be downloaded to `targets/%two_letters_code%/android.xml` files.
