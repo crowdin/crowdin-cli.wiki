@@ -1,5 +1,5 @@
 Welcome to the **crowdin-cli** wiki!
 
-## Table of contents:
+## Table of contents
 - [Download translations from Crowdin to the specified target file](https://github.com/crowdin/crowdin-cli/wiki/Download-translations-from-Crowdin-to-the-specified-target-file)
 - [Pseudo-localization download](https://github.com/crowdin/crowdin-cli/wiki/Pseudo-localization-download)
