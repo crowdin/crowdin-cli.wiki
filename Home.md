@@ -5,3 +5,4 @@ Welcome to the **crowdin-cli** wiki!
 - [Pseudo-localization download](https://github.com/crowdin/crowdin-cli/wiki/Pseudo-localization-download)
 - [Using Crowdin CLI with Proxy Server](https://github.com/crowdin/crowdin-cli/wiki/Using-Crowdin-CLI-with-Proxy-Server)
 - [Attach labels to the uploaded strings](https://github.com/crowdin/crowdin-cli/wiki/Attach-labels-to-the-uploaded-strings)
+- [Configuring export options for each file group](https://github.com/crowdin/crowdin-cli/wiki/Configuring-export-options-for-each-file-group)
