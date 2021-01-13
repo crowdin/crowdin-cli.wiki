@@ -1,4 +1,4 @@
-To manage glossaries in your account or Crowdin Enterprise organization use the following commands:
+To manage glossaries in your Crowdin account or Crowdin Enterprise organization use the following commands:
 
 | Command                     | Description                        |
 |-----------------------------|------------------------------------|
