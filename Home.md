@@ -11,6 +11,7 @@
     - [Translation and proofreading progress](https://github.com/crowdin/crowdin-cli/wiki/Translation-and-proofreading-progress)
     - [Pre-Translation](https://github.com/crowdin/crowdin-cli/wiki/Pre-Translation)
     - [List project target languages](https://github.com/crowdin/crowdin-cli/wiki/List-project-target-languages)
+    - [Pseudo localization download](https://github.com/crowdin/crowdin-cli/wiki/Pseudo-localization-download)
 - Configuration
     - [Attach labels to the uploaded strings](https://github.com/crowdin/crowdin-cli/wiki/Attach-labels-to-the-uploaded-strings)
     - [Excluding target languages for uploaded sources](https://github.com/crowdin/crowdin-cli/wiki/Excluding-target-languages-for-uploaded-sources)
