@@ -1,6 +1,7 @@
 **Q1.** 
 
 I'm trying to download translations and getting the following error: `Downloaded translations don't match the current project configuration. The translations for the following sources will be omitted`.
+
 **A.**
 
 The issue is related to the *Resulting file after translations export* files configuration.
