@@ -21,7 +21,7 @@
     - [Translation Memory management](https://github.com/crowdin/crowdin-cli/wiki/Translation-Memory-management)
 - [Using Crowdin CLI with Proxy Server](https://github.com/crowdin/crowdin-cli/wiki/Using-Crowdin-CLI-with-Proxy-Server)
 - [Ignoring hidden files during upload sources](https://github.com/crowdin/crowdin-cli/wiki/Ignoring-hidden-files-during-upload-sources)
-- [FAQ](https://github.com/crowdin/crowdin-cli/wiki/FAQ)
+- [FAQ](https://github.com/crowdin/crowdin-cli/wiki/FAQ) :question:
 
 ---
 
