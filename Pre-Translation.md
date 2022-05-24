@@ -12,6 +12,7 @@ crowdin pre-translate
 crowdin pre-translate -h
 crowdin pre-translate --method tm
 crowdin pre-translate --method mt --engine-id=...
+crowdin pre-translate --method tm --language "fr" --language "de"
 ```
 
 ### Options
