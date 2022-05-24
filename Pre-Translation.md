@@ -22,8 +22,7 @@ crowdin pre-translate --method mt --engine-id=...
       --no-progress       Disable progress on executed command
   -v, --verbose           Provide more information on the command execution
       --no-colors         Disable colors and styles
-  -c, --config=...        Specify a path to the configuration file. Default:
-                            crowdin.yml or crowdin.yaml
+  -c, --config=...        Specify a path to the configuration file. Default: crowdin.yml or crowdin.yaml
       --identity=...      Specify a path to user-specific credentials
   -l, --language=...      Languages to which pre-translation should be applied
       --method=...        Defines pre-translation method. Available values: 'mt', 'tm'
@@ -38,3 +37,11 @@ crowdin pre-translate --method mt --engine-id=...
       --plain                                   Provide plain, processable output
 
 ```
+
+### Notes
+
+CLI is using the `crowdin.yml` configuration for pre-translating files.
+
+- First, it will find local source files that are matching the source configuration pattern. 
+- Then, CLI tries to find the corresponding files in the Crowdin project.
+- After that CLI will request pre-translation for the found file IDs (matching these files to local sources and configuration file).
