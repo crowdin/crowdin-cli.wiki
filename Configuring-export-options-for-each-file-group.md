@@ -1,6 +1,6 @@
 There is a way to specify export options for each file-group in the *crowdin.yml* configuration file:
 
-```
+```yml
 files: [
      {
          'source': ...
@@ -16,6 +16,11 @@ files: [
          'source': ...
          'translation': ...
          'export_only_approved': true # Export only approved
+     },
+     { # Only for Crowdin Enterprise
+         'source': ...
+         'translation': ...
+         'export_string_that_passed_workflow': true # Defines whether to export only strings that passed workflow
      },
 ]
 ```
