@@ -1,4 +1,4 @@
-**Q1.** 
+### **Q1** 
 
 I'm trying to download translations and getting the following error: `Downloaded translations don't match the current project configuration. The translations for the following sources will be omitted`.
 
@@ -14,7 +14,7 @@ It might affect some existing integrations because the files structure will chan
 
 ---
 
-**Q2.**
+### **Q2**
 
 Downloading sources doesn't work, getting the warning `No sources found for '***' pattern. Check the source paths in your configuration file`.
 
@@ -34,7 +34,7 @@ crowdin download -c ~/project/crowdin.yml --base-path "..."
 
 ---
 
-**Q3.**
+### **Q3**
 
 Crowdin CLI fails with an error `Java unable to find valid certification path to api.crowdin.com. ... PKIX path building failed`.
 
@@ -47,5 +47,13 @@ This is an issue with the certificates and is not related to the CLI. Try the fo
 3) Run the CLI from the same machine, but fully change the directory and path (as the example: run CLI from another local disk instead of the current one, because there is a chance it's connected with disk permissions);
 4) Connect to another network and try to run the same command;
 
+
 [**Read more**](https://stackoverflow.com/questions/21076179/pkix-path-building-failed-and-unable-to-find-valid-certification-path-to-requ).
 
+---
+
+### **Q4**
+ 
+Empty strings keys appear after translations download for JSON file format ([#457](https://github.com/crowdin/crowdin-cli/issues/457), [#497](https://github.com/crowdin/crowdin-cli/issues/497), [#502](https://github.com/crowdin/crowdin-cli/issues/502))
+
+**A.** This is caused by using the *Skip untranslated strings* export option when some translations are missing. By default, Crowdin will export these keys but the value will be empty. If you need such untranslated strings to be trimmed completely from the exported JSON files, please [contact](https://crowdin.com/contacts) our Customer Success Service.
